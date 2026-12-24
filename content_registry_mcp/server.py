@@ -3,8 +3,8 @@
 Content Registry MCP Server - Register, verify, and track content provenance with cryptographic hashing."""
 
 import sys, os
-from auth_middleware import check_access
-from persistence import ServerStore
+from .auth_middleware import check_access
+from .persistence import ServerStore
 
 import json, hashlib, time, uuid
 from collections import defaultdict

@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "content-registry-mcp"
-version = "1.0.11"
+version = "1.0.12"
 readme = "README.md"
 description = "Content Registry MCP server. Tools: register content, verify content, search registry. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["auth_middleware.py", "persistence.py", "server.py"]
 
 [project.scripts]
-content-registry-mcp = "server:main"
-content_registry_mcp = "server:main"
+content-registry-mcp = "content_registry_mcp.server:main"
+content_registry_mcp = "content_registry_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["content_registry_mcp"]
